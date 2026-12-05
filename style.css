@@ -1,0 +1,67 @@
+/* =========================================================
+Attendance Tracker - Custom Stylesheet (style.css)
+========================================================= */
+
+:root {
+--font-primary: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+{
+box-sizing: border-box;
+-webkit-tap-highlight-color: transparent;
+}
+
+body {
+font-family: var(--font-primary);
+overflow-x: hidden;
+}
+
+/* Modal Pop-In Animation */
+@keyframes modalPopIn {
+0% {
+opacity: 0;
+transform: scale(0.95) translateY(8px);
+}
+100% {
+opacity: 1;
+transform: scale(1) translateY(0);
+}
+}
+
+.modal-animate {
+animation: modalPopIn 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Calendar Day Cell Hover & Active Effects */
+#calendarGrid button {
+user-select: none;
+cursor: pointer;
+transition: transform 0.12s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+#calendarGrid button:hover {
+transform: translateY(-1px);
+}
+
+#calendarGrid button:active {
+transform: scale(0.95);
+}
+
+/* Custom Clean Scrollbar */
+::-webkit-scrollbar {
+width: 6px;
+height: 6px;
+}
+
+::-webkit-scrollbar-track {
+background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+background: rgba(148, 163, 184, 0.4);
+border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+background: rgba(100, 116, 139, 0.6);
+}
